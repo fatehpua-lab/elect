@@ -1,0 +1,6 @@
+{
+  "name": "Résidence 35 Lots — Électricité & Charges",
+  "description": "Gestion transparente de l'électricité Sonelgaz et des charges de copropriété pour une résidence de 35 appartements (blocs A, B et C).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
